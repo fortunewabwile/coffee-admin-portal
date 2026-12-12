@@ -1,0 +1,75 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Coffee R Us",
+      "description": "The go to store for your coffee needs",
+      "phone_number": "555-5555"
+    }
+  ],
+  "coffee": [
+    {
+      "id": 1,
+      "name": "Vanilla Bean",
+      "description": "Medium roast, nutty flavor",
+      "origin": "Colombia",
+      "price": 10
+    },
+    {
+      "id": 2,
+      "name": "House Blend",
+      "description": "Dark roast, rich flavor",
+      "origin": "Vietnam",
+      "price": 12
+    },
+    {
+      "id": 3,
+      "name": "Morning Sun",
+      "description": "Light roast, bright and citrusy",
+      "origin": "Ethiopia",
+      "price": 14.5
+    },
+    {
+      "id": 4,
+      "name": "Midnight Oil",
+      "description": "Extra dark roast, bold and smoky",
+      "origin": "Brazil",
+      "price": 11.5
+    },
+    {
+      "id": 5,
+      "name": "Caramel Drift",
+      "description": "Medium roast, sweet caramel notes",
+      "origin": "Guatemala",
+      "price": 13
+    },
+    {
+      "id": 6,
+      "name": "Hazelnut Haze",
+      "description": "Medium roast, smooth hazelnut finish",
+      "origin": "Costa Rica",
+      "price": 12.5
+    },
+    {
+      "id": 7,
+      "name": "Mountain Peak",
+      "description": "Medium-dark roast, chocolatey",
+      "origin": "Kenya",
+      "price": 15
+    },
+    {
+      "id": 8,
+      "name": "Sunrise Espresso",
+      "description": "Dark roast, strong and syrupy",
+      "origin": "Italy",
+      "price": 13.5
+    },
+    {
+      "name": "Arabica",
+      "description": "milder and more flavourful and aromatic brew",
+      "origin": "Arabia ",
+      "price": 12,
+      "id": 9
+    }
+  ]
+}

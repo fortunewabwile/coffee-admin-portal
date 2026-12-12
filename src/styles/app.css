@@ -1,0 +1,151 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #8b6347;
+  color: #1a1a1a;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: #7a5a43;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  padding-bottom: 2px;
+}
+
+.navbar a.active {
+  border-bottom: 2px solid #fff;
+}
+
+main { padding: 1rem 2rem; }
+
+.hero {
+  text-align: center;
+  padding: 6rem 1rem;
+}
+
+.hero h1 { font-size: 3rem; margin: 0; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.shop-layout {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 1.5rem;
+}
+
+.sidebar {
+  background: #a08068;
+  padding: 1rem;
+  border-radius: 8px;
+  align-self: start;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 999px;
+}
+
+.origin-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  color: #fff;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.product-card {
+  background: #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  color: inherit;
+  text-decoration: none;
+}
+
+.product-card:hover { background: #eee; }
+.product-card h3 { margin-top: 0; }
+
+.product-detail {
+  background: #ddd;
+  padding: 1.5rem;
+  border-radius: 8px;
+  max-width: 500px;
+}
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.admin-form,
+.product-editor {
+  background: #ddd;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.admin-form h3,
+.product-editor h3 { margin-top: 0; }
+
+.admin-form label {
+  display: block;
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+.admin-form input {
+  width: 100%;
+  padding: 0.4rem;
+  margin-top: 0.25rem;
+}
+
+.admin-form button {
+  margin-top: 1rem;
+}
+
+.product-editor ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.editor-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #bbb;
+}
+
+.editor-name { flex: 1 1 100%; font-weight: 600; }
+.editor-row input { width: 90px; padding: 0.25rem; }
+
+@media (max-width: 700px) {
+  .shop-layout { grid-template-columns: 1fr; }
+  .admin-layout { grid-template-columns: 1fr; }
+}
