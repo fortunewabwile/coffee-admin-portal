@@ -40,6 +40,10 @@ Run the tests:
 ```bash
 npx vitest run
 ```
+## Live Demo
+
+- Front end (Vercel): https://coffee-admin-portal-beta.vercel.app
+- Backend (Render): https://coffee-admin-portal-leox.onrender.com/coffee
 
 ## Routes
 
@@ -136,6 +140,8 @@ Filtered products are not stored in state. `Shop` calculates them during render 
 - Search matches product names only, not descriptions.
 - The API address is hard-coded in `src/config.js`, and the app needs json-server running to work.
 - Form validation is basic (required fields only).
+- The Render backend sleeps when idle, so the first load can take up to a minute.
+- Data added or edited on the live site is not permanent and resets when the backend restarts.
 
 ## Debugging Notes
 
